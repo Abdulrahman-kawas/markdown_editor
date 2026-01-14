@@ -10,7 +10,7 @@ function updatePreview() {
 // save text
 function saveContent() {
     localStorage.setItem('markdownContent', textarea.value);
-    alert(' ok 保存しました！');
+    alert('ok seved');
 }
 
 // load saved text

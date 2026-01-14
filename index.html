@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>マークダウンエディタ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>マークダウンエディタ</h1>
+    <button id="saveButton">保存</button>
+</header>
+
+<main>
+    <div class="editorSection">
+        <h2>編集</h2>
+        <textarea id="markdownInput"
+            placeholder="ここにマークダウンを入力してください..."></textarea>
+    </div>
+
+    <div class="previewSection">
+        <h2>プレビュー</h2>
+        <div id="htmlPreview"></div>
+    </div>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/4.0.2/marked.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
+

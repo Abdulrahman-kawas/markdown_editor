@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+}
+
+/* Header */
+header {
+    background-color: #252526;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 20px;
+}
+
+#saveButton {
+    background-color: #0e639c;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Layout */
+main {
+    display: flex;
+    height: calc(100vh - 68px);
+    padding: 16px;
+    gap: 16px;
+}
+
+/* Sections */
+.editorSection,
+.previewSection {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Titles */
+.editorSection h2,
+.previewSection h2 {
+    margin-bottom: 8px;
+    font-size: 16px;
+    color: white;
+}
+
+/* Editor */
+#markdownInput {
+    flex: 1;
+    background-color: #1f1f1f;
+    color: #d4d4d4;
+    border: 1px solid #333;
+    border-radius: 4px;
+    padding: 12px;
+    resize: none;
+    font-family: Consolas, monospace;
+}
+
+/* Preview */
+#htmlPreview {
+    flex: 1;
+    background-color: #252526;
+    border: 1px solid #333;
+    border-radius: 4px;
+    padding: 12px;
+    overflow-y: auto;
+}
+
+/* Markdown */
+#htmlPreview p {
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+#htmlPreview code {
+    background-color: #333;
+    padding: 2px 6px;
+    border-radius: 3px;
+}
+
+#htmlPreview pre {
+    background-color: #333;
+    padding: 10px;
+    border-radius: 4px;
+    overflow-x: auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .editorSection,
+    .previewSection {
+        min-height: 40vh;
+    }
+}
